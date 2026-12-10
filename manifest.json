@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.10",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.10.bin",
-  "sha256": "c6e1f48384512685d46518b91b688e4ed9e4ffcf435bd62f27b28d3c2536a089",
-  "release_notes": "v1.1.10: Heart rate keeps following you while your hand moves (the learned tracker takes over at once instead of holding an old value) and updates faster at rest. SpO2 is only shown when it can be trusted: your skin is warm, you are still, and the pulse looks normal; it is the median of the last 30 s, and otherwise the app shows -- instead of an old or wrong number (update the app to see --). SpO2 calibration is still a single resting reading, so values well away from ~98% are not yet calibrated.",
+  "latest_version": "1.1.39",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.39.bin",
+  "sha256": "3514168aac0aa2869955f805551c8f2f944c7dd0da3628ea8c8b66929fc99843",
+  "release_notes": "v1.1.39: Major heart rate accuracy upgrade (hr_nn v6) with joint optical+accelerometer motion cancellation, cleanliness-weighted spectral recovery, and closed-loop fast AFE AGC. Greatly improves heart rate tracking while walking, driving, and moving your hands, prevents false heart rate readings when unworn, and improves rest responsiveness.",
   "min_app_version": "1.0.0"
 }
