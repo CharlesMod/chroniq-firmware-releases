@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.42",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.42.bin",
-  "sha256": "220b08c5cc517d3c331c9b0ae842fe8d21369965dfdb975b38bee00d299e7ce4",
-  "release_notes": "v1.1.42: Motion-adaptive optical averaging (100 sps avg-1 normally/background for ~7+ day battery, stepping up to 200 sps avg-2 during active motion for stronger optical motion cancellation) plus a 60 s BLE-disconnect grace window so brief drops do not reset live HR tracking.",
+  "latest_version": "1.1.43",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.43.bin",
+  "sha256": "e6c95fd1af3288a9b652502868e6b407178c726e731841c00eee6ae18a301870",
+  "release_notes": "v1.1.43: Event-driven charge detection (BMA530 motion-edge fast SAADC + CV rail lock + BLE advert flags + GATT 0x2A1A push) and calibrated M5f SpO2 (16-beat sliding coherent templates, 0.5 Hz HPF, green template gate, and log(PI_IR) perfusion compensation).",
   "min_app_version": "1.0.0"
 }
