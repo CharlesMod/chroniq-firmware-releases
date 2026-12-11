@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.40",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.40.bin",
-  "sha256": "eca78ecc031d02b43ebd68be9a5145b26e86c54c0ac3e0d37fc83aa676e50143",
-  "release_notes": "v1.1.40: Major heart rate accuracy upgrade (hr_nn v7) with 2x weight-tied looping residual CNN, 0-lag optical-only projection for step-cadence collisions, motion-transition awareness (mot_delta), and closed-loop fast AFE AGC. Cuts walk/cooldown transition error in half and improves tracking across walking, driving, and idle transitions.",
+  "latest_version": "1.1.41",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.41.bin",
+  "sha256": "e0388bdfa29a2ea249012c69a89cb08fc0615dd436ea9cb2e3bc4de272965912",
+  "release_notes": "v1.1.41: Power-tuned for ~7-day mixed daily wear (~20+ hr continuous live tracking) while preserving full hr_nn v7 accuracy: 100 sps avg-1 optical sampling, 20% FS linear-efficiency fast AFE AGC, 1.0-1.285 s BLE advertising, and 15-min background HR / hourly SpO2 cadence.",
   "min_app_version": "1.0.0"
 }
