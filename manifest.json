@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.45",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.45.bin",
-  "sha256": "6267ed2535dc04c469be98b10c19b582819e596bacc55aa80363dc99639590cb",
-  "release_notes": "v1.1.45: Run rest battery/charge detection before ACQ_IDLE 1 s probes so BLE-connected pucks on the charger push 0x2A1A CHARGING within 2.5-5 s, and track CC-ramp peaks without premature flat-count decay.",
+  "latest_version": "1.1.46",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.46.bin",
+  "sha256": "d2cd8ae339bd4d4d2631c01487472f145e8e362210b49533028dc80700e54312",
+  "release_notes": "v1.1.46: Hardware-calibrated charge detection (+25 mV cradle step, -20 mV lift-off drop, +20 mV sustained CC climb for mid-charge reboots, and 4225 mV cradle rail threshold).",
   "min_app_version": "1.0.0"
 }
