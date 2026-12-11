@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.46",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.46.bin",
-  "sha256": "d2cd8ae339bd4d4d2631c01487472f145e8e362210b49533028dc80700e54312",
-  "release_notes": "v1.1.46: Hardware-calibrated charge detection (+25 mV cradle step, -20 mV lift-off drop, +20 mV sustained CC climb for mid-charge reboots, and 4225 mV cradle rail threshold).",
+  "latest_version": "1.2.0",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.2.0.bin",
+  "sha256": "32ed6168300918df07ee7ba546f46cf9aec463a8b316ad6776a9616326a5d392",
+  "release_notes": "v1.2.0 MVP: 2x weight-tied looping HR tracker (3.82 bpm real-world MAE), fast AFE AGC (0% saturation), motion-adaptive 100/200 sps averaging, 60 s BLE-disconnect grace window, calibrated M5f SpO2 (10 mg stillness gate, log(PI_IR) compensation), off-wrist flesh rejection, and event-driven hardware-calibrated charge detection.",
   "min_app_version": "1.0.0"
 }
