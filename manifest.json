@@ -1,7 +1,7 @@
 {
-  "latest_version": "1.1.43",
-  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.43.bin",
-  "sha256": "e6c95fd1af3288a9b652502868e6b407178c726e731841c00eee6ae18a301870",
-  "release_notes": "v1.1.43: Event-driven charge detection (BMA530 motion-edge fast SAADC + CV rail lock + BLE advert flags + GATT 0x2A1A push) and calibrated M5f SpO2 (16-beat sliding coherent templates, 0.5 Hz HPF, green template gate, and log(PI_IR) perfusion compensation).",
+  "latest_version": "1.1.44",
+  "firmware_url": "https://charlesmod.github.io/chroniq-firmware-releases/firmware/firmware_ota_v1.1.44.bin",
+  "sha256": "6b36358cef7e5be74ebfc51c3ad279b5dad98690a3cde5d0972bde2f2bcc7419",
+  "release_notes": "v1.1.44: Calibrated M5f SpO2 stillness gate tuned to 10 mg fast EMA (fixes stationary desk dropouts, 0.34% MAE on blind 3DEE holdout, 0.0% false SpO2 while driving) and motion-adaptive optics thresholds tuned to 0.10 g / 0.065 g to avoid 200 sps overhead during normal car vibration.",
   "min_app_version": "1.0.0"
 }
